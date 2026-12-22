@@ -1,0 +1,11 @@
+@import url(../public/vendor/fonts/fonts.css);
+@page{size:A4;margin:18mm 18mm 20mm}@page cover{margin:0}*{box-sizing:border-box}
+body{margin:0;font:10.5pt/1.55 'Hanken Grotesk',sans-serif;color:#241a2b;-webkit-print-color-adjust:exact}
+.cover{page:cover;height:296mm;background:#a01733;color:#fff;padding:28mm 22mm;display:flex;flex-direction:column;break-after:page}.cover .lg{display:flex;align-items:center;gap:5mm;font:800 19pt Gabarito}.cover svg{width:18mm;height:18mm}.cover h1{font:800 44pt/1.02 Gabarito;margin:auto 0 6mm}.cover .sub{font-size:14.5pt;line-height:1.45;max-width:145mm;margin:0 0 auto}.cover .ft{border-top:1.2mm solid #ffd94f;padding-top:6mm;display:flex;justify-content:space-between}
+h2{font:800 19pt/1.15 Gabarito;color:#a01733;margin:9mm 0 2.5mm;break-after:avoid}h3{font:800 13pt Gabarito;margin:5.5mm 0 1.5mm;break-after:avoid}.toch{margin-top:0;font-size:18pt;color:#a01733}
+p{margin:0 0 3mm}ul,ol{margin:0 0 4mm;padding-left:6mm}li{margin-bottom:1.3mm}li::marker{color:#a01733;font-weight:700}a{color:#a01733}
+.toc{list-style:none;padding:0;columns:2;column-gap:10mm}.toc li{break-inside:avoid;padding:1.5mm 0;border-bottom:.2mm solid #ddd}.toc a{text-decoration:none;color:inherit}
+table{width:100%;border-collapse:collapse;margin:2mm 0 5mm;font-size:9.7pt}th{background:#a01733;color:#fff;text-align:left}th,td{padding:2mm 2.6mm;vertical-align:top;border-bottom:.2mm solid #ddd}tr{break-inside:avoid}thead{display:table-header-group}td:first-child{font-weight:700}
+.note,.warn{border-radius:3mm;padding:3.5mm 4.5mm;margin:3mm 0 5mm;break-inside:avoid}.note{background:#fff1ee}.warn{background:#ffe9b8}.note p:last-child,.warn p:last-child{margin:0}
+figure{margin:4mm 0 6mm;break-inside:avoid;text-align:center}figure img{max-width:100%;max-height:84mm;border:.25mm solid #d5d0d8;border-radius:3mm}figure.s img{max-height:72mm;max-width:110mm}figcaption{font-size:8.7pt;color:#666;margin-top:1.5mm}
+.chk{list-style:none;padding-left:0}.chk li{padding-left:7mm;position:relative}.chk li::before{content:"";position:absolute;left:0;top:.9mm;width:3.6mm;height:3.6mm;border:.35mm solid #a01733;border-radius:.8mm}code{font:9.5pt Consolas,monospace;background:#f3f1f4;padding:.2mm 1mm;border-radius:1mm}

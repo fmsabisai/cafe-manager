@@ -1,0 +1,57 @@
+{
+  "name": "cafe-manager",
+  "productName": "Cafe Manager",
+  "version": "1.0.0",
+  "description": "The till and PC timer for internet cafés",
+  "main": "main.js",
+  "author": "Cafe Manager",
+  "license": "UNLICENSED",
+  "scripts": {
+    "sync": "node sync.js",
+    "start": "node sync.js && electron .",
+    "dist": "node sync.js && electron-builder --win nsis --x64 --publish never"
+  },
+  "build": {
+    "appId": "na.cafemanager.app",
+    "productName": "Cafe Manager",
+    "asar": true,
+    "afterPack": "./after-pack.js",
+    "files": [
+      "main.js",
+      "preload.js",
+      "server.js",
+      "ui/**/*",
+      "app/**/*",
+      "!app/docs/**",
+      "!app/vendor/firebase-*",
+      "build/icon.png"
+    ],
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "electronLanguages": [
+      "en-US",
+      "en-GB"
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": "always",
+      "shortcutName": "Cafe Manager",
+      "artifactName": "Cafe-Manager-Setup-${version}.${ext}",
+      "include": "installer.nsh",
+      "deleteAppDataOnUninstall": false
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "rcedit": "^5.0.2"
+  }
+}

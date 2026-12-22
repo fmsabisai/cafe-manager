@@ -1,0 +1,15 @@
+rules_version = '2';
+// Cafe Manager. Each café belongs to one Google account, and only that account can open it.
+service cloud.firestore {
+  match /databases/{db}/documents {
+    match /cafes/{owner}/{list}/{id} {
+      function mine() { return request.auth != null && request.auth.uid == owner && request.auth.token.firebase.sign_in_provider == 'google.com'; }
+      allow read, delete: if mine();
+      allow create, update: if mine()
+        && list in ['config', 'stations', 'menu', 'stock', 'staff', 'orders', 'members', 'vouchers', 'shifts', 'sales', 'log']
+        && request.resource.data.keys().hasOnly(['j', 'day'])
+        && request.resource.data.j is string && request.resource.data.j.size() < 900000
+        && request.resource.data.day is string && request.resource.data.day.size() <= 10;
+    }
+  }
+}

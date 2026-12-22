@@ -1,0 +1,36 @@
+<!-- title: Installation Guide -->
+<!-- sub: Put Cafe Manager on the main computer, extra tills and every customer PC, and keep the records safe. -->
+<h2>What you need</h2>
+<ul><li>Windows 10 or 11, 64-bit, on every computer.</li><li>One <b>main computer</b> at the counter. It stays on while the café is open.</li><li>All computers on the same network, by cable or Wi-Fi. Internet is not needed for Cafe Manager to run.</li><li>An administrator password for each computer, to install.</li><li>Windows set to choose the date and time automatically, on every computer.</li></ul>
+<div class="warn"><p><b>Keep guests off this network.</b> If you offer Wi-Fi to visitors, put it on the router's guest network. Messages between the café's computers are not encrypted.</p></div>
+<h2>Install the program</h2>
+<p>Do this on every computer. It is the same installer each time.</p>
+<ol><li>Download it from <a href="https://cafe-manager-na.web.app/docs/">cafe-manager-na.web.app/docs</a>. You can copy it to a USB stick.</li><li>Open <b>Cafe-Manager-Setup.exe</b>.</li><li>Windows may say it protected your PC, because the installer is not signed yet. If you downloaded it from the address above, press <b>More info</b>, then <b>Run anyway</b>.</li><li>Allow the change, follow the steps and open Cafe Manager.</li></ol>
+<p>The installer also adds two Windows Firewall rules, so that computers on the same network can reach the main computer (TCP 8780) and find it (UDP 8781).</p>
+[[win-pick|The first question on every computer|s]]
+<h2>Set up the main computer</h2>
+<ol><li>Choose <b>Main computer</b>.</li><li>Fill in the business name, logo, PCs, prices and staff. The Setup and Branding Guide explains each part.</li><li>Open <b>Settings</b> and find <b>Computers in the café</b>. You need the two codes there for the next steps.</li></ol>
+[[computers|The codes and the computers that joined]]
+<table><thead><tr><th>Code</th><th>Used for</th></tr></thead><tbody><tr><td>Customer PC code</td><td>Joining the PCs that customers rent</td></tr><tr><td>Staff code</td><td>Joining an extra till, and unlocking or closing a customer PC. Keep it private.</td></tr></tbody></table>
+<h2>Set up each customer PC</h2>
+<ol><li>Install the program and choose <b>Customer PC</b>.</li><li>The main computer appears after a few seconds. If it does not, type the address shown beside the codes, such as 192.168.1.10.</li><li>Type the <b>customer PC code</b> and press <b>Join</b>.</li><li>Choose which PC this is. Put a sticker with the same name on it.</li></ol>
+[[win-seat|Choose which PC this is|s]]
+<p>The PC locks at once and shows the café's name and logo. From now on Cafe Manager opens when this Windows user signs in.</p>
+<h2>Make customer PCs harder to get around</h2>
+<p>The lock screen covers the whole screen, but it is a program and not a part of Windows. Someone who knows Windows well may still open Task Manager with Ctrl+Alt+Del. These steps matter:</p>
+<ul class="chk"><li>Give customers a <b>standard</b> Windows account, not an administrator.</li><li>Let Windows sign in to that account when the PC starts.</li><li>Install and join while signed in to that same customer account, and type the administrator password when Windows asks.</li><li>Turn off Task Manager for that account, with Group Policy on Windows Pro.</li><li>Place the PCs where staff can see them.</li></ul>
+<div class="warn"><p><b>Between two customers,</b> close the programs and sign out of websites. Cafe Manager locks the screen, but does not close programs or delete files that the last customer left open. Restarting the PC closes the programs.</p></div>
+<h2>Add another till</h2>
+<ol><li>Install the program and choose <b>Extra till</b>.</li><li>Type the <b>staff code</b> and press <b>Join</b>.</li></ol>
+<p>Both tills show the same café. To use that computer for something else later, open <b>Settings</b>, <b>Help</b>, and press <b>Use this computer for something else</b>.</p>
+<h2>Open or close a locked PC as staff</h2>
+<p>On the lock screen press <b>Staff</b> at the bottom, type the staff code, and choose whether to close Cafe Manager or set the PC up again.</p>
+<h2>Backups</h2>
+<p>The records are on the main computer only. A backup is saved there every day, in <b>Documents</b>, in the folder <b>Cafe Manager Backups</b>. The newest 30 are kept.</p>
+<ul class="chk"><li>Once a week, copy the newest backup to a USB stick or an online drive. If the main computer is stolen or breaks, backups on that same computer are gone too.</li><li>Keep the copy private. It holds the names and phone numbers of members.</li></ul>
+<h3>Move to a new main computer</h3>
+<ol><li>In <b>Settings</b>, <b>Records and backups</b>, press <b>Save a backup now</b> and copy the file.</li><li>Install Cafe Manager on the new computer, choose <b>Main computer</b> and fill in the form quickly. The backup replaces it.</li><li>Press <b>Restore a backup</b> and choose the file.</li><li>Join every customer PC and till again with the new codes. On a customer PC, press <b>Staff</b>, type the old staff code and choose to set it up again.</li></ol>
+<h2>Update or remove</h2>
+<p>To update, save a backup, then run the new installer over the old one on every computer. The records stay. Remove Cafe Manager in Windows Settings, under <b>Apps</b>. The records stay on the computer after removal.</p>
+<h2>When something does not work</h2>
+<table><thead><tr><th>Problem</th><th>Try this</th></tr></thead><tbody><tr><td>The main computer is not found</td><td>Check that Cafe Manager is open there and that both are on the same network. Then type the address by hand. Some Wi-Fi routers stop devices from seeing each other; look for "client isolation" and turn it off.</td></tr><tr><td>A customer PC says No connection</td><td>The main computer is off, or the network is down. It connects again by itself.</td></tr><tr><td>The address of the main computer changed</td><td>Reserve a fixed address for it in the router. Then set up each PC again with that address.</td></tr><tr><td>The clock is wrong</td><td>Set date and time to automatic on both computers.</td></tr><tr><td>Too many tries</td><td>Wait a minute, then type the code carefully.</td></tr></tbody></table>

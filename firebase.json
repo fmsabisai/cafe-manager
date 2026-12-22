@@ -1,0 +1,13 @@
+{
+  "firestore": { "rules": "firestore.rules", "location": "africa-south1" },
+  "hosting": {
+    "public": "public",
+    "ignore": ["**/.*"],
+    "headers": [{ "source": "**", "headers": [
+      { "key": "Cache-Control", "value": "no-cache" },
+      { "key": "X-Content-Type-Options", "value": "nosniff" },
+      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+    ] }]
+  },
+  "emulators": { "auth": { "port": 9099 }, "firestore": { "port": 8080 }, "ui": { "enabled": false } }
+}

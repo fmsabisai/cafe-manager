@@ -1,0 +1,4 @@
+/* Gabarito and Hanken Grotesk, SIL Open Font License. Kept here so the app works without internet. */
+@font-face{font-family:Gabarito;font-weight:700;font-display:swap;src:url(gabarito-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Gabarito;font-weight:800;font-display:swap;src:url(gabarito-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Hanken Grotesk";font-weight:100 900;font-display:swap;src:url(hanken-grotesk-latin-wght-normal.woff2) format("woff2")}

@@ -1,0 +1,11 @@
+node_modules/
+.firebase/
+*.log
+.env*
+*.pem
+*.key
+serviceAccount*.json
+*firebase-adminsdk*.json
+tests/shots/
+desktop/app/
+desktop/dist/
