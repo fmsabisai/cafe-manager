@@ -13,7 +13,7 @@
     try { await fs.enablePersistence({ synchronizeTabs: true }); kept = true; } catch { }
     await new Promise(r => { const u = au.onAuthStateChanged(() => { u(); r(); }); });
   })().catch(e => { starting = null; throw e; }));
-  const WORDS = { 'auth/popup-closed-by-user': 'The Google window was closed before you finished.', 'auth/cancelled-popup-request': 'The Google window was closed before you finished.', 'auth/popup-blocked': 'Your browser blocked the Google window. Allow pop-ups for this page and try again.', 'auth/network-request-failed': 'There is no internet. Signing in needs internet.' };
+  const WORDS = { 'auth/popup-closed-by-user': 'The Google window was closed before you finished.', 'auth/cancelled-popup-request': 'The Google window was closed before you finished.', 'auth/popup-blocked': 'Your browser blocked the Google window. Allow pop-ups for this page and try again.', 'auth/network-request-failed': 'Google could not be reached. Check the internet and try again.' };
   async function signIn() {
     const p = new firebase.auth.GoogleAuthProvider(); p.setCustomParameters({ prompt: 'select_account' });
     try { await au.signInWithPopup(p); } catch (e) { throw Error(WORDS[e.code] || e.message); }
